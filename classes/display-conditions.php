@@ -202,6 +202,8 @@ class Advanced_Ads_Display_Conditions
 		return $this->conditions;
 	}
 
+	// fixes: Deprecated: Optional parameter $options declared before required parameter $ad is implicitly treated as a required parameter in C:\xampp\htdocs\wp-content\plugins\advanced-ads\classes\display-conditions.php on line 213
+
 	/**
 	 * Controls frontend checks for conditions
 	 *
@@ -210,7 +212,7 @@ class Advanced_Ads_Display_Conditions
 	 *
 	 * @return bool false, if ad can’t be delivered
 	 */
-	public static function frontend_check($options = [], $ad)
+	public static function frontend_check($ad, $options = [])
 	{
 		// Early bail!!
 		if (!$ad) {
